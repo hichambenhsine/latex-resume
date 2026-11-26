@@ -1,6 +1,5 @@
 # Modern Software Engineer Resume Template
-
-[![Compiler](https://img.shields.io/static/v1?label=Compiler&message=pdfLaTeX&color=blue)](https://www.latex-project.org/)
+[![LaTeX](https://img.shields.io/badge/LaTeX-pdfLaTeX-2e86de.svg)](https://www.latex-project.org/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
 A modular, ATS-compliant LaTeX resume template engineered for Software Engineers, Backend Developers, and Distributed Systems practitioners.
