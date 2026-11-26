@@ -1,0 +1,90 @@
+% Typography & Engine Support
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{microtype}
+
+% Modern Font (Sans-Serif): Choose Lato, Roboto, or Inter.
+% Alternative: \usepackage{charter} for a classy serif look.
+\usepackage[default]{lato}
+
+% Page Geometry
+\usepackage[
+a4paper,
+top=1.2cm,
+bottom=1.2cm,
+left=1.2cm,
+right=1.2cm
+]{geometry}
+
+% Graphics & Shapes
+\usepackage{graphicx}
+\usepackage{tikz}
+
+% Colors
+\usepackage{xcolor}
+\definecolor{primary}{RGB}{33, 37, 41}
+\definecolor{secondary}{RGB}{75, 85, 99}
+\definecolor{accent}{RGB}{37, 99, 235}
+\definecolor{linegray}{RGB}{229, 231, 235}
+
+\color{primary}
+
+% Icons & Links
+\usepackage{fontawesome5}
+\usepackage[hidelinks, colorlinks=true]{hyperref}
+\hypersetup{
+    linkcolor=accent,
+    urlcolor=accent
+}
+
+% List Formatting
+\usepackage{enumitem}
+\setlist[itemize]{
+    leftmargin=1.2em,
+    noitemsep,
+    topsep=0.2em,
+    partopsep=0pt,
+    parsep=0.1em
+}
+
+% Paragraph settings
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+\usepackage{comment}
+
+% ---------------- Custom Commands ----------------
+
+% Section Headers with accent divider
+\newcommand{\sectiontitle}[1]{%
+    \par\vspace{0.8em}%
+    {\large\bfseries\color{primary} \uppercase{#1}}\par
+    \vspace{0.2em}%
+    {\color{linegray}\hrule height 0.8pt}\par
+    \vspace{0.4em}%
+}
+
+% Work / Education Entry
+\newcommand{\resumeEntry}[4]{%
+    \par
+    \textbf{#1} \hfill \textcolor{secondary}{\small #2} \\
+    \textcolor{secondary}{\textit{#3}} \hfill \textcolor{secondary}{\small #4}%
+    \par\vspace{0.2em}%
+}
+
+% Project Entry
+\newcommand{\resumeProject}[4]{%
+    \par
+    \textbf{#1} \textbar\ \textit{\small #2} \hfill \textcolor{secondary}{\small #3}%
+    \ifx&#4&%
+    \else
+    \\
+    {\small \url{#4}}%
+    \fi
+    \par\vspace{0.2em}%
+}
+
+% Skill Category
+\newcommand{\resumeSkill}[2]{%
+    \par
+    \textbf{#1:} #2 \vspace{0.2em}%
+}
